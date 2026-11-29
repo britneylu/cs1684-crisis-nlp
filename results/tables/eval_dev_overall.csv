@@ -1,2 +1,3 @@
 model,macro_precision,macro_recall,macro_f1,weighted_f1,accuracy
 TF-IDF + LR,0.6115,0.6785,0.6407,0.8116,0.8043
+BERT,0.7335,0.7506,0.7416,0.8785,0.8779
